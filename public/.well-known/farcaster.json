@@ -10,14 +10,14 @@
     "subtitle": "Built with Zara",
     "description": "Test Fixed Mini App is a Base Mini App built with Zara.",
     "iconUrl": "https://0co.to/images/zara-2.png",
-    "homeUrl": "https://test-fixed-mini-app.vistara.dev",
-    "splashImageUrl": "https://dummyimage.com/200x200/0a0b0d/ffffff.png&text=Splash",
+    "homeUrl": "https://testfixedminiapp-v0p9-d41k29zbw-vistara.vercel.app",
+    "splashImageUrl": "https://testfixedminiapp-v0p9-d41k29zbw-vistara.vercel.app/splash.png",
     "splashBackgroundColor": "#000000",
-    "heroImageUrl": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Hero",
+    "heroImageUrl": "https://testfixedminiapp-v0p9-d41k29zbw-vistara.vercel.app/image.png",
     "tagline": "Test Fixed Mini App",
     "screenshotUrls": [
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot1",
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot2"
+      "https://testfixedminiapp-v0p9-d41k29zbw-vistara.vercel.app/screenshot.png",
+      "https://testfixedminiapp-v0p9-d41k29zbw-vistara.vercel.app/screenshot.png"
     ],
     "primaryCategory": "social",
     "tags": [
@@ -25,6 +25,6 @@
       "miniapp",
       "onchainkit"
     ],
-    "webhookUrl": "https://test-fixed-mini-app.vistara.dev/api/webhook"
+    "webhookUrl": "https://testfixedminiapp-v0p9-d41k29zbw-vistara.vercel.app/api/webhook"
   }
 }
